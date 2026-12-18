@@ -18,7 +18,7 @@ func NewLibrary() *Library {
 }
 
 func (l *Library) HasBook(id string) bool {
-	_, exists := l.books[id]
+	exists := l.books[id]
 	return exists
 }
 
